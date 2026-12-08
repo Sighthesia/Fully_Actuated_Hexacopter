@@ -5,6 +5,17 @@
 
 **状态：已归档（ARCHIVED）。** 本仓仅作为设计记录保存，不再主动维护。
 
+## 整机
+
+![六旋翼全驱动整机等轴视图](docs/images/iso.jpg)
+
+俯视图（含六片护罩环与可倾转桨组）：
+
+![俯视图](docs/images/top.jpg)
+
+模型源文件：`model/Hexarotor_V30_FullAssembly.FCStd`（FreeCAD）。整机外包络约
+494 × 444 × 153 mm（含护罩）。
+
 ## 结构
 
 | 路径 | 内容 |
@@ -13,6 +24,7 @@
 | `docs/` | 设计规格（`docs/superpowers/specs/`）、交接文档、验收清单 |
 | `sim/` | 推进/气动仿真（`propulsion_model.py` 等） |
 | `Netlist_*.tel` | 分电板、双路 BLDC 电调、CYT4BB7 飞控、IMU 模块的网表导出 |
+| `docs/images/` | 整机渲染与各板 PCB 图 |
 | `ardupilot/` | 飞控固件（submodule，`feat/mt9v034-capture`） |
 | `AI8051U_AM32_ESC/` | AI8051U 上的 AM32 移植与 ESC Bus 协议（submodule，`feat/escbus-tel`） |
 
