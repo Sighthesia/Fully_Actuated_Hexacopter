@@ -1,0 +1,36 @@
+{
+ "type": "process",
+ "name": "BatteryTray PETG 0.20 @X2D",
+ "from": "User",
+ "instantiation": "true",
+ "inherits": "0.20mm Standard @BBL X2D",
+ "compatible_printers": [
+  "Bambu Lab X2D 0.4 nozzle"
+ ],
+ "compatible_printers_condition": "",
+ "layer_height": "0.2",
+ "initial_layer_print_height": "0.2",
+ "wall_loops": "3",
+ "top_shell_layers": "4",
+ "bottom_shell_layers": "3",
+ "sparse_infill_density": "40%",
+ "sparse_infill_pattern": "grid",
+ "detect_thin_wall": "1",
+ "ensure_vertical_shell_thickness": "ensure_all",
+ "enable_support": "0",
+ "brim_type": "outer_only",
+ "brim_width": "3",
+ "bridge_speed": [
+  "25",
+  "25",
+  "25",
+  "25",
+  "200",
+  "200"
+ ],
+ "seam_position": "aligned",
+ "elefant_foot_compensation": "0.15",
+ "reduce_infill_retraction": "1",
+ "ironing_type": "no ironing",
+ "filename_format": "BatteryTray_PETG_{nozzle_diameter}_{layer_height}.gcode"
+}

@@ -1,0 +1,19 @@
+# --- FreeCAD / CAD 临时与备份 ---
+*.FCBak
+*.FCStd1
+*.lck
+*.bak
+
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- 可再生中间产物 ---
+model/**/render/_mesh/
+model/archive/
+
+# CAD/切片工程的中间备份，不入归档
+*.bak
+*.bak_*
+*.FCBak
+*.FCStd1

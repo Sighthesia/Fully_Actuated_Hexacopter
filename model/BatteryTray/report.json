@@ -1,0 +1,653 @@
+{
+  "part": "BatteryTray_PETG",
+  "generated_by": "model/BatteryTray/build_tray.py (FreeCAD 26.3.0)",
+  "frame": "CAD: X right, Y forward, Z up; plate bottom z=0",
+  "solids": 1,
+  "shells": 1,
+  "faces": 342,
+  "isValid": true,
+  "isClosed": true,
+  "volume_mm3": 34384.74365632307,
+  "mass_g_at_0.70": 24.06932055942615,
+  "mass_g_at_solid_1.27": 43.668624443530305,
+  "mass_limit_g": 28.0,
+  "com_mm": [
+    7.817244723344677e-10,
+    -3.9365498895177685e-10,
+    -26.529165143795463
+  ],
+  "bbox_mm": {
+    "x": [
+      -47.0,
+      47.0
+    ],
+    "y": [
+      -78.0,
+      78.0
+    ],
+    "z": [
+      -52.00000000000001,
+      0.0
+    ],
+    "size": [
+      94.0,
+      156.0,
+      52.00000000000001
+    ]
+  },
+  "stl_freecad_mesh": {
+    "points": 8795,
+    "facets": 17670,
+    "isSolid": true,
+    "hasNonManifolds": false,
+    "hasSelfIntersections": false,
+    "volume_mm3": 34383.11328125
+  },
+  "interference_mm3": {
+    "n_parts": 47,
+    "max": 0.0,
+    "n_nonzero": 0,
+    "per_part": {
+      "Carbon_BasePlate_2mm": 0.0,
+      "Carbon_TopPlate_1p5mm": 0.0,
+      "Center_Standoff_0": 0.0,
+      "Center_Standoff_1": 0.0,
+      "Center_Standoff_2": 0.0,
+      "Center_Standoff_3": 0.0,
+      "Center_Standoff_4": 0.0,
+      "Center_Standoff_5": 0.0,
+      "MotorMount_Arm0_CW": 0.0,
+      "PropGuard_Bottom_Arm0": 0.0,
+      "PropGuard_Top_Arm0": 0.0,
+      "TPU_Landing_Skid_Arm0": 0.0,
+      "MotorMount_Arm1_CCW": 0.0,
+      "PropGuard_Bottom_Arm1": 0.0,
+      "PropGuard_Top_Arm1": 0.0,
+      "TPU_Landing_Skid_Arm1": 0.0,
+      "MotorMount_Arm2_CW": 0.0,
+      "PropGuard_Bottom_Arm2": 0.0,
+      "PropGuard_Top_Arm2": 0.0,
+      "TPU_Landing_Skid_Arm2": 0.0,
+      "MotorMount_Arm3_CCW": 0.0,
+      "PropGuard_Bottom_Arm3": 0.0,
+      "PropGuard_Top_Arm3": 0.0,
+      "TPU_Landing_Skid_Arm3": 0.0,
+      "MotorMount_Arm4_CW": 0.0,
+      "PropGuard_Bottom_Arm4": 0.0,
+      "PropGuard_Top_Arm4": 0.0,
+      "TPU_Landing_Skid_Arm4": 0.0,
+      "MotorMount_Arm5_CCW": 0.0,
+      "PropGuard_Bottom_Arm5": 0.0,
+      "PropGuard_Top_Arm5": 0.0,
+      "TPU_Landing_Skid_Arm5": 0.0,
+      "GuardFrame_0": 0.0,
+      "GuardFrame_1": 0.0,
+      "GuardFrame_2": 0.0,
+      "GuardFrame_3": 0.0,
+      "GuardFrame_4": 0.0,
+      "GuardFrame_5": 0.0,
+      "GuardLink_A_lo0": 0.0,
+      "GuardLink_A_hi0": 0.0,
+      "GuardLink_B_lo0": 0.0,
+      "GuardLink_A_lo1": 0.0,
+      "GuardLink_A_hi1": 0.0,
+      "GuardLink_B_lo1": 0.0,
+      "GuardLink_A_lo2": 0.0,
+      "GuardLink_A_hi2": 0.0,
+      "GuardLink_B_lo2": 0.0
+    }
+  },
+  "ground": {
+    "z_min": -52.00000000000001,
+    "vol_below_ground_mm3": 0.0,
+    "bed_contact_area_mm2": 1692.4352470928975
+  },
+  "holes": {
+    "count_found_at_z0": 6,
+    "max_err_mm": 0.0,
+    "rows": [
+      {
+        "truth": [
+          42.0,
+          0.0
+        ],
+        "found": [
+          42.0,
+          0.0
+        ],
+        "err_mm": 0.0
+      },
+      {
+        "truth": [
+          21.0,
+          36.373
+        ],
+        "found": [
+          21.0,
+          36.373
+        ],
+        "err_mm": 0.0
+      },
+      {
+        "truth": [
+          -21.0,
+          36.373
+        ],
+        "found": [
+          -21.0,
+          36.373
+        ],
+        "err_mm": 0.0
+      },
+      {
+        "truth": [
+          -42.0,
+          0.0
+        ],
+        "found": [
+          -42.0,
+          0.0
+        ],
+        "err_mm": 0.0
+      },
+      {
+        "truth": [
+          -21.0,
+          -36.373
+        ],
+        "found": [
+          -21.0,
+          -36.373
+        ],
+        "err_mm": 0.0
+      },
+      {
+        "truth": [
+          21.0,
+          -36.373
+        ],
+        "found": [
+          21.0,
+          -36.373
+        ],
+        "err_mm": 0.0
+      }
+    ]
+  },
+  "boss_plate_contact_mm2": {
+    "(42,0)": 55.57,
+    "(21,36.373)": 55.57,
+    "(-21,36.373)": 55.57,
+    "(-42,0)": 55.57,
+    "(-21,-36.373)": 55.57,
+    "(21,-36.373)": 55.57
+  },
+  "inner_boss_battery_seat_mm2": {
+    "(21,36.373)": 174.4,
+    "(-21,36.373)": 174.4,
+    "(-21,-36.373)": 174.4,
+    "(21,-36.373)": 174.4
+  },
+  "inner_boss_battery_seat_total_mm2": 697.59,
+  "battery_probe": {
+    "box": [
+      44.0,
+      141.0,
+      43.0
+    ],
+    "z": [
+      -47.5,
+      -4.5
+    ],
+    "intersection_mm3": 0.0
+  },
+  "strap_probes": {
+    "y_mm": [
+      52.5,
+      -52.5
+    ],
+    "width": 22.0,
+    "thickness": 2.5,
+    "path": "closed loop around battery + both side walls (over battery top, down wall outer faces, through bottom notches, under battery)",
+    "intersection_mm3": {
+      "+52.5": 0.0,
+      "-52.5": 0.0
+    }
+  },
+  "feet": {
+    "rows": [
+      {
+        "name": "post_foot_R",
+        "contact_area_mm2": 184.4,
+        "contact_bbox_x_mm": 16.2,
+        "contact_bbox_y_mm": 14.4,
+        "centroid_abs_x_mm": 37.66
+      },
+      {
+        "name": "corner_foot_RF",
+        "contact_area_mm2": 174.1,
+        "contact_bbox_x_mm": 14.2,
+        "contact_bbox_y_mm": 13.2,
+        "centroid_abs_x_mm": 30.14
+      },
+      {
+        "name": "corner_foot_RB",
+        "contact_area_mm2": 174.1,
+        "contact_bbox_x_mm": 14.2,
+        "contact_bbox_y_mm": 13.2,
+        "centroid_abs_x_mm": 30.14
+      },
+      {
+        "name": "post_foot_L",
+        "contact_area_mm2": 184.4,
+        "contact_bbox_x_mm": 16.2,
+        "contact_bbox_y_mm": 14.4,
+        "centroid_abs_x_mm": 37.66
+      },
+      {
+        "name": "corner_foot_LF",
+        "contact_area_mm2": 174.1,
+        "contact_bbox_x_mm": 14.2,
+        "contact_bbox_y_mm": 13.2,
+        "centroid_abs_x_mm": 30.14
+      },
+      {
+        "name": "corner_foot_LB",
+        "contact_area_mm2": 174.1,
+        "contact_bbox_x_mm": 14.2,
+        "contact_bbox_y_mm": 13.2,
+        "centroid_abs_x_mm": 30.14
+      }
+    ],
+    "chamfer_mm": 0.8,
+    "plan_radius_mm": 2.0
+  },
+  "screws": {
+    "type": "ISO 10642 M3 90\u00b0 countersunk, 6 pcs, one length",
+    "seat_face_z": -4.5,
+    "seat_d": 6.6,
+    "cone_tip_z": -2.8000000000000003,
+    "pet_g_under_head_mm": 2.8000000000000003
+  },
+  "print": {
+    "orientation": "as installed, z=-52 on bed, no supports",
+    "downward_faces_steeper_than_45deg": [
+      {
+        "z": -21.6,
+        "area_mm2": 52.0,
+        "bbox": [
+          -13.0,
+          13.0,
+          -73.5,
+          -71.5
+        ],
+        "surface": "Plane",
+        "kind": "end-wall window top: bridge (span 32.0 mm)"
+      },
+      {
+        "z": -46.5,
+        "area_mm2": 28.0,
+        "bbox": [
+          23.0,
+          24.4,
+          -62.5,
+          -42.5
+        ],
+        "surface": "Plane",
+        "kind": "strap notch top: bridge (span 23.0 mm)"
+      },
+      {
+        "z": -46.5,
+        "area_mm2": 28.0,
+        "bbox": [
+          23.0,
+          24.4,
+          42.5,
+          62.5
+        ],
+        "surface": "Plane",
+        "kind": "strap notch top: bridge (span 23.0 mm)"
+      },
+      {
+        "z": -4.5,
+        "area_mm2": 355.11,
+        "bbox": [
+          -23.0,
+          23.0,
+          31.87,
+          40.87
+        ],
+        "surface": "Plane",
+        "kind": "cross-beam underside: bridge between side walls (span 46.0 mm), carries inner boss seats"
+      },
+      {
+        "z": -4.5,
+        "area_mm2": 355.11,
+        "bbox": [
+          -23.0,
+          23.0,
+          -40.87,
+          -31.87
+        ],
+        "surface": "Plane",
+        "kind": "cross-beam underside: bridge between side walls (span 46.0 mm), carries inner boss seats"
+      },
+      {
+        "z": -9.6,
+        "area_mm2": 31.2,
+        "bbox": [
+          23.0,
+          25.4,
+          46.0,
+          59.0
+        ],
+        "surface": "Plane",
+        "kind": "side-wall window top: bridge (span 13.0 mm)"
+      },
+      {
+        "z": -9.6,
+        "area_mm2": 52.5,
+        "bbox": [
+          23.0,
+          25.4,
+          7.0,
+          28.87
+        ],
+        "surface": "Plane",
+        "kind": "side-wall window top: bridge (span 21.9 mm)"
+      },
+      {
+        "z": -9.6,
+        "area_mm2": 52.5,
+        "bbox": [
+          23.0,
+          25.4,
+          -28.87,
+          -7.0
+        ],
+        "surface": "Plane",
+        "kind": "side-wall window top: bridge (span 21.9 mm)"
+      },
+      {
+        "z": -9.6,
+        "area_mm2": 31.2,
+        "bbox": [
+          23.0,
+          25.4,
+          -59.0,
+          -46.0
+        ],
+        "surface": "Plane",
+        "kind": "side-wall window top: bridge (span 13.0 mm)"
+      },
+      {
+        "z": -46.5,
+        "area_mm2": 28.0,
+        "bbox": [
+          -24.4,
+          -23.0,
+          42.5,
+          62.5
+        ],
+        "surface": "Plane",
+        "kind": "strap notch top: bridge (span 23.0 mm)"
+      },
+      {
+        "z": -46.5,
+        "area_mm2": 28.0,
+        "bbox": [
+          -24.4,
+          -23.0,
+          -62.5,
+          -42.5
+        ],
+        "surface": "Plane",
+        "kind": "strap notch top: bridge (span 23.0 mm)"
+      },
+      {
+        "z": -9.6,
+        "area_mm2": 52.5,
+        "bbox": [
+          -25.4,
+          -23.0,
+          7.0,
+          28.87
+        ],
+        "surface": "Plane",
+        "kind": "side-wall window top: bridge (span 21.9 mm)"
+      },
+      {
+        "z": -9.6,
+        "area_mm2": 31.2,
+        "bbox": [
+          -25.4,
+          -23.0,
+          46.0,
+          59.0
+        ],
+        "surface": "Plane",
+        "kind": "side-wall window top: bridge (span 13.0 mm)"
+      },
+      {
+        "z": -9.6,
+        "area_mm2": 52.5,
+        "bbox": [
+          -25.4,
+          -23.0,
+          -28.87,
+          -7.0
+        ],
+        "surface": "Plane",
+        "kind": "side-wall window top: bridge (span 21.9 mm)"
+      },
+      {
+        "z": -9.6,
+        "area_mm2": 31.2,
+        "bbox": [
+          -25.4,
+          -23.0,
+          -59.0,
+          -46.0
+        ],
+        "surface": "Plane",
+        "kind": "side-wall window top: bridge (span 13.0 mm)"
+      },
+      {
+        "z": -21.6,
+        "area_mm2": 52.0,
+        "bbox": [
+          -13.0,
+          13.0,
+          71.5,
+          73.5
+        ],
+        "surface": "Plane",
+        "kind": "end-wall window top: bridge (span 32.0 mm)"
+      },
+      {
+        "z": -10.0,
+        "area_mm2": 12.0,
+        "bbox": [
+          29.5,
+          33.5,
+          -1.5,
+          1.5
+        ],
+        "surface": "Plane",
+        "kind": "web window top: bridge (span 8.0 mm)"
+      },
+      {
+        "z": -10.0,
+        "area_mm2": 12.0,
+        "bbox": [
+          -33.5,
+          -29.5,
+          -1.5,
+          1.5
+        ],
+        "surface": "Plane",
+        "kind": "web window top: bridge (span 8.0 mm)"
+      }
+    ],
+    "inner_boss_cantilever_overhang_mm": 0.0
+  },
+  "topology": {
+    "screw_through_holes": 6,
+    "battery_bay_openings": 3,
+    "side_wall_windows": 8,
+    "end_wall_windows": 2,
+    "web_windows": 2,
+    "expected_genus": 21,
+    "expected_euler": -40
+  },
+  "params": {
+    "HOLE_R": 42.0,
+    "HOLE_ANG_DEG": [
+      0,
+      60,
+      120,
+      180,
+      240,
+      300
+    ],
+    "HOLES": [
+      [
+        42.0,
+        0.0
+      ],
+      [
+        21.0,
+        36.373
+      ],
+      [
+        -21.0,
+        36.373
+      ],
+      [
+        -42.0,
+        0.0
+      ],
+      [
+        -21.0,
+        -36.373
+      ],
+      [
+        21.0,
+        -36.373
+      ]
+    ],
+    "HOLE_D": 3.2,
+    "BOSS_D": 9.0,
+    "PLATE_Z": 0.0,
+    "BODY_TOP_Z": -0.4,
+    "BAT_X": 44.0,
+    "BAT_Y": 141.0,
+    "BAT_Z": 43.0,
+    "BAT_TOP_Z": -4.5,
+    "BAT_BOT_Z": -47.5,
+    "GROUND_Z": -52.0,
+    "X_LIMIT": 47.0,
+    "Y_LIMIT": 78.0,
+    "FIT": 1.0,
+    "SIDE_IN": 23.0,
+    "SIDE_T": 2.4,
+    "SIDE_OUT": 25.4,
+    "END_IN": 71.5,
+    "END_T": 2.0,
+    "END_OUT": 73.5,
+    "WALL_TOP_Z": -4.6,
+    "TOP_RAIL_H": 5.0,
+    "BOT_RAIL_H": 5.0,
+    "WIN_R": 3.0,
+    "CENTER_POST_HW": 4.0,
+    "BEAM_Y": 36.373,
+    "BEAM_W": 9.0,
+    "BEAM_Z0": -4.5,
+    "BEAM_Z1": -0.4,
+    "BEAM_POST_OUT": 26.0,
+    "CSK_FACE_Z": -4.5,
+    "CSK_FACE_D": 6.6,
+    "BORE_D": 7.0,
+    "CSK_BORE_TOP_Z": -4.7,
+    "CSK_TIP_Z": -2.8000000000000003,
+    "INNER_RELIEF_Z0": -17.0,
+    "POST_D": 10.0,
+    "WEB_T": 3.0,
+    "WEB_WIN": [
+      27.5,
+      35.5,
+      -45.0,
+      -10.0,
+      2.0
+    ],
+    "FOOT_T": 2.5,
+    "FOOT_CHAMFER": 0.8,
+    "FOOT_R": 2.0,
+    "POST_FOOT": [
+      30.0,
+      47.0,
+      -8.0,
+      8.0
+    ],
+    "CORNER_FOOT": [
+      23.0,
+      38.0,
+      64.0,
+      78.0
+    ],
+    "STRAP_Y": 52.5,
+    "STRAP_W": 22.0,
+    "STRAP_T": 2.5,
+    "STRAP_CLR": 0.5,
+    "NOTCH_TOP_Z": -46.5,
+    "NOTCH_R": 1.5,
+    "STRAP_EDGE_R": 1.0,
+    "NOTCH_Y0": 41.0,
+    "NOTCH_Y1": 64.0,
+    "STRAP_WIN": [
+      43.0,
+      62.0
+    ],
+    "CABLE_NOTCH_W": 26.0,
+    "CABLE_NOTCH_H": 12.0,
+    "CABLE_NOTCH_R": 2.0,
+    "END_WIN": [
+      -16.0,
+      16.0,
+      -46.0,
+      -21.6,
+      3.0
+    ],
+    "RHO_EQ": 0.7,
+    "RHO_SOLID": 1.27,
+    "MASS_LIMIT_G": 28.0,
+    "EPS_VOL": 1e-06,
+    "SIDES": [
+      1,
+      -1
+    ]
+  },
+  "checks": {
+    "AC-02_single_solid": true,
+    "AC-02_mesh_solid": true,
+    "AC-03_zero_interference_all_parts": true,
+    "AC-03_ground_tangent": true,
+    "AC-03_only_bosses_above_-0.4": true,
+    "AC-04_hole_positions": true,
+    "AC-04_boss_contact_ge_30": true,
+    "AC-04_inner_battery_seat_ge_30_each": true,
+    "AC-04_inner_battery_seat_ge_150_total": true,
+    "AC-05_battery_probe_zero": true,
+    "AC-06_feet_z": true,
+    "AC-06_battery_bottom_z": true,
+    "AC-07_mass": true,
+    "AC-08_strap_probes_zero": true,
+    "envelope_X": true,
+    "envelope_Y": true,
+    "envelope_Ztop": true,
+    "feet_contact_ge_12x12": true,
+    "feet_half_width_ge_26": true,
+    "overhangs_all_classified": true
+  },
+  "build_time_s": 4.7
+}

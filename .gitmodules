@@ -1,0 +1,8 @@
+[submodule "ardupilot"]
+	path = ardupilot
+	url = https://github.com/Sighthesia/ardupilot.git
+	branch = feat/mt9v034-capture
+[submodule "AI8051U_AM32_ESC"]
+	path = AI8051U_AM32_ESC
+	url = https://github.com/Sighthesia/AI8051U_AM32_ESC.git
+	branch = feat/escbus-tel
