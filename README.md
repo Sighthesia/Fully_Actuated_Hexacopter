@@ -18,19 +18,13 @@
 
 ## 电路
 
-三块自研板（EasyEDA 工程导出，编辑器视图）：
+| 飞控 CYT4BB7 | 分电板 | 双路 BLDC 电调（AI8051U + 2×DRV8320H） |
+|---|---|---|
+| ![CYT4BB7 飞控 PCB](docs/images/pcb-fc.jpg) | ![分电板 PCB](docs/images/pcb-pdb.jpg) | ![双路 BLDC 电调 PCB](docs/images/pcb-esc.jpg) |
 
-| 飞控 CYT4BB7 | 分电板 |
-|---|---|
-| ![CYT4BB7 飞控 PCB](docs/images/pcb-fc.jpg) | ![分电板 PCB](docs/images/pcb-pdb.jpg) |
-
-| 双路 BLDC 电调（AI8051U + 2×DRV8320H） | IMU 模块 / 双摄像头板 |
-|---|---|
-| ![双路 BLDC 电调 PCB](docs/images/pcb-esc.jpg) | 网表见 `Netlist_ICM45868+BMI088_IMU模块_2026-11-30.tel`、`Netlist_CYT2BL3…` |
-
-板级网表导出：`Netlist_CYT4BB7飞控_五寸六旋翼_2026-11-30.tel`、
-`Netlist_分电板_五寸六旋翼_2026-11-30.tel`、
-`Netlist_双路BLDC电调_五寸六旋翼_2026-11-30.tel`。
+三块板均为自研，另有 IMU 模块（ICM45868/BMI088）与 CYT2BL3 双摄像头板。
+网表导出：`Netlist_CYT4BB7飞控_*`、`Netlist_分电板_*`、`Netlist_双路BLDC电调_*`、
+`Netlist_ICM45868+BMI088_IMU模块_*`（均为 `.tel`）。
 
 ## 结构
 
