@@ -106,3 +106,11 @@
 - FreeCAD 26.3.0 `self_check` 通过：B 侧环环净距 0.704 mm，环-桥 0.600 mm，框-框 0.650 mm；通孔 0 失败、螺丝刀遮挡 0。
 - 已复开 GUI 保存的 FCStd，核对六片上环、三个 B 顶桥及 ESC 网格。出图见 [上环俯视](../../../model/guard_render/upper-rings-top.png)、[B 顶桥近景](../../../model/guard_render/b-top-bridge-closeup.png) 和 [整机俯视](../../../model/guard_render/assembly-top.png)。
 - Plate2–4 已由 Bambu Studio 重新切片并导出。Plate2 无切片警告，Plate3/4 报告局部悬垂未获支撑。三种修改件的 STL 均为单连通水密网格。尚未试打或试装。
+
+## 9. 2026-12-09 后续：取消 B 侧上部支撑
+
+- B 顶桥、两侧耳台和每框 B 侧立柱已移除；B 间隙仅通过底部连接件互联。该决定取代第 5、6 节的抬桥与同色方案。
+- 上环保留 R70.5..72.4 环带，并补回缺口内辐条，外圈与辐条均连续。
+- 复核数据：单环 7.083 cm³；B 侧环间净距 0.704 mm；框间上部净距 12.003 mm；6 件连接件均无干涉。
+- Plate2 现为 6 件连接件（`Plate2_GuardLinks_6x_X2D.3mf`），Plate3/4 为 11 柱护罩框。B 顶桥螺钉不再采购，其余 A/B 底连接螺钉不变。
+- 近景见 [B 侧近景](../../../model/guard_render/b-side-closeup.png)。仍未经实物试装。

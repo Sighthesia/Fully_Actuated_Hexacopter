@@ -191,3 +191,16 @@ FreeCAD 复核六片上环各为单个有效实体。B 侧环间、环与桥、�
 
 已保存整机装配、导出 STL 和 STEP，并重新切片 Plate2–4。俯视图、近景和验收情况见 [连续性修复记录](2026-12-08-upper-guard-ring-continuity-handover.md#8-方案-a-实施记录)。
 
+
+## 2026-12-09 简化：取消 B 侧上部连接
+
+B 型间隙上方原有 6 根立柱、2 个内侧耳台和 1 件顶桥，功能上与 A 型双层连接重复。现移除每片护罩框 B 侧的 ±120° 立柱、耳台、削平和顶桥，B 间隙只保留低矮底桥。
+
+- 每片框 11 根立柱，体积 21.230 cm³，仍为单个有效实体；奇偶两款各 3 件全等。
+- 上网罩在缺口内补回 2 mm 辐条与 R70.5..72.4 环带，外圈连续，单环体积 7.083 cm³。
+- B 侧环间最小净距 0.704 mm；B 型相邻框上部净距由 0.650 mm 增至 12.003 mm；A 型连接维持原状。
+- 连接件为 A 型 3 件、B 型 3 件；取消 B 顶桥的 6 颗 M3×10 螺钉。
+- Plate2 重新切片后为 6 件护罩连接件，无切片警告，文件名改为 `Plate2_GuardLinks_6x_X2D.3mf`；Plate3/4 更新为 11 柱护罩框。
+- 验收脚本 `.specs/verify_upper_guard_ring.py` 校验 B 侧立柱缺席、辐条与外圈连续、环间净距。
+
+出图：[上环俯视](../../../model/guard_render/upper-rings-top.png)、[B 侧近景](../../../model/guard_render/b-side-closeup.png)、[整机俯视](../../../model/guard_render/assembly-top.png)。
